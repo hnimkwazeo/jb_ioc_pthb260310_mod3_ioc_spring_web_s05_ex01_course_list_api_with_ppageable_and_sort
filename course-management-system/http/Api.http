@@ -1,0 +1,51 @@
+### Create Instructor
+POST http://localhost:8080/api/instructors
+Content-Type: application/json
+
+{
+  "name": "Nguyen Van A",
+  "email": "nguyenvana@gmail.com"
+}
+
+### Get All Courses with Pagination
+GET http://localhost:8080/api/courses?page=0&size=10&sort=title&direction=ASC
+Content-Type: application/json
+
+### Create Course
+POST http://localhost:8080/api/courses
+Content-Type: application/json
+
+{
+  "title":"Spring Boot",
+  "status":"INACTIVE",
+  "instructorId":1
+}
+
+### Update Course
+PUT http://localhost:8080/api/courses/1
+Content-Type: application/json
+
+{
+  "title":"Spring Boot Advanced",
+  "status":"ACTIVE",
+  "instructorId":1
+}
+
+### Create Student
+POST http://localhost:8080/api/students
+Content-Type: application/json
+
+{
+  "name":"Tran Van B",
+  "email":"tranvanb@gmail.com"
+}
+
+### Enroll Student
+POST http://localhost:8080/api/student-enrollments
+Content-Type: application/json
+
+{
+  "studentId":1,
+  "courseId":1
+}
+
